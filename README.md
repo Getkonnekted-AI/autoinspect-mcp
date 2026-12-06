@@ -1,5 +1,7 @@
 # Auto Inspect — South African vehicle checks (MCP server)
 
+[![mcptry](https://mcptry.com/badge/za.co.autoinspect/sa-vehicle)](https://mcptry.com/servers/za.co.autoinspect/sa-vehicle)
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server for **South African vehicle checks**, by [GetKonnektED](https://getkonnekted.com) (Konnektivity (Pty) Ltd t/a GetKonnektED, reg. 2026/363576/07).
 
 **Server URL:** `https://autoinspect.co.za/api/mcp/vehicle` — Streamable HTTP, **no sign-in, no key**, free.
